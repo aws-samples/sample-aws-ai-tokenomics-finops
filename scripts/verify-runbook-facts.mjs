@@ -476,6 +476,9 @@ const REVIEWED_FACT_REPLACEMENT_MANIFEST = {
   // fallback count from 61 to 63 and Track 2's from 119 to 127; the evidence phrases name them.
   // 2026-11-23, sweep-4 content PR: nine newly cited references (216-224) take the Track 1 card's
   // fallback count from 63 to 68 and Track 2's from 127 to 131; the evidence phrases name them.
+  // 2026-11-30, sweep-5 content PR: five newly cited references (225-229), and existing sources now also
+  // cited in Track 1, take the Track 1 card's fallback count from 68 to 74 and Track 2's from 131 to 132; the
+  // evidence phrases name them.
   // 2026-11-16, sweep-3 content PR (R54): the tiered-routing worked card moves from GPT-5.6 Sol and
   // Luna (In-Region rates) to GPT-6.1 Sol and GPT-6 Luna (Global rates), and its price table becomes
   // one line. Each retired price and total is bound to the new figure that replaces it.
@@ -517,10 +520,10 @@ const REVIEWED_FACT_REPLACEMENT_MANIFEST = {
       owners: [
         reviewedOwner('integers:10', reviewedPhrase('11 levers 35 questions')),
         reviewedOwner('integers:32', reviewedPhrase('0/35 answered'), reviewedPhrase('0/39 answered')),
-        reviewedOwner('integers:36', reviewedPhrase('35 questions 68 references')),
+        reviewedOwner('integers:36', reviewedPhrase('35 questions 74 references')),
         reviewedOwner('integers:20', reviewedPhrase('17 levers 39 questions')),
-        reviewedOwner('integers:43', reviewedPhrase('39 questions 131 references')),
-        reviewedOwner('integers:75', reviewedPhrase('131 references'))
+        reviewedOwner('integers:43', reviewedPhrase('39 questions 132 references')),
+        reviewedOwner('integers:75', reviewedPhrase('132 references'))
       ]
     },
     {
@@ -568,7 +571,7 @@ const canonicalJson = (value) => {
 const reviewedManifestSha256 = (manifest) => createHash('sha256')
   .update(canonicalJson(manifest))
   .digest('hex');
-const REVIEWED_FACT_REPLACEMENT_MANIFEST_SHA256 = '40591b1a1e1cc929f1b62ac7f26651fbf86e34fdb8c68e15eb14e7efa38144ea';
+const REVIEWED_FACT_REPLACEMENT_MANIFEST_SHA256 = '990e67f1849dd14b225d86e68d3ef2b5c7f7ce0a8b3ca0c01e5eaca889440a13';
 const FACT_REPLACEMENT_CONTRACTS = REVIEWED_FACT_REPLACEMENT_MANIFEST.contracts;
 
 /**

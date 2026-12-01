@@ -5,7 +5,7 @@
 Runbook: https://aws-samples.github.io/sample-aws-ai-tokenomics-finops/#context-budget
 
 - [146] Claude Haiku 5.5 model card (features, pricing and long-context note). Amazon Bedrock User Guide, AWS; accessed 5 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html
-- [150] AWS Price List bulk offer, AmazonBedrockFoundationModels (offer version 20261120083414, us-east-1 Standard rows for Claude Sonnet 5.5 and Claude Haiku 5.5, Claude Opus 5.5 cache-read rows and Claude Fable 5.2 Global rows). AWS; accessed 23 November 2026. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json
+- [150] AWS Price List bulk offer, AmazonBedrockFoundationModels (offer version 20261123095841, us-east-1 Standard rows for Claude Sonnet 5.5 and Claude Haiku 5.5, Global rows for Claude Sonnet 4.5 and Claude Haiku 4.5, Claude Opus 5.5 cache-read rows and Claude Fable 5.2 Global rows). AWS; accessed 30 November 2026. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json
 - [147] GPT-6 Sol model card (pricing, short and long context). Amazon Bedrock User Guide, AWS; accessed 5 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-sol.html
 - [148] GPT-6.1 Sol model card (features and pricing). Amazon Bedrock User Guide, AWS; accessed 5 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-sol.html
 - [191] GPT-6.1 Terra model card (pricing and service tiers). Amazon Bedrock User Guide, AWS; accessed 9 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-terra.html
