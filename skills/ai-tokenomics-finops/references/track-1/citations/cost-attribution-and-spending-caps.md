@@ -20,6 +20,7 @@ Runbook: https://aws-samples.github.io/sample-aws-ai-tokenomics-finops/#cost-att
 - [42] Introducing Claude apps gateway for AWS. AWS Machine Learning Blog, Jul 2026. https://aws.amazon.com/blogs/machine-learning/introducing-claude-apps-gateway-for-aws/
 - [77] Multi-provider generative AI gateway on AWS. AWS Solutions Library. https://docs.aws.amazon.com/solutions/multi-provider-generative-ai-gateway-on-aws/
 - [118] Configuring budget actions. AWS Cost Management User Guide, AWS. https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-controls.html
+- [230] AI cost governance in AWS Billing and Cost Management. AWS What’s New, 1 December 2026; accessed 7 December 2026. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/
 - [119] Getting started with AWS Cost Anomaly Detection. AWS Cost Management User Guide, AWS. https://docs.aws.amazon.com/cost-management/latest/userguide/getting-started-ad.html
 - [41] FinOps for AI Working Group. FinOps Foundation (Linux Foundation). https://www.finops.org/wg/finops-for-ai/
 - [120] Requesting a quota increase. Service Quotas User Guide, AWS. https://docs.aws.amazon.com/servicequotas/latest/userguide/request-quota-increase.html
