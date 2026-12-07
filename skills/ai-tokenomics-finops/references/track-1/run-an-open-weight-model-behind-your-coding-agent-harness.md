@@ -18,7 +18,7 @@ Answer each question with: `yes` (Fully covered), `wip` (Partially), `no` (Not c
 ## `owm-q2` Have you reviewed the gateway, data-handling, and model-provenance path for the open-weight model, including whether it runs in your account on Amazon Bedrock or through a third-party API?
 
 - Personas: governance
-- Fully covered looks like: Start with the managed open-weight models in Amazon Bedrock, which bill per token and need no infrastructure of your own. The launch list includes coding-oriented models such as Kimi K2.5 and Qwen3 Coder Next (Amazon Bedrock adds six open weights models [135]), and GLM 5.3 followed in October 2026 for eligible customers (GLM 5.3 model card [216]).
+- Fully covered looks like: Start with the managed open-weight models in Amazon Bedrock, which bill per token and need no infrastructure of your own. The launch list includes coding-oriented models such as Kimi K2.5 and Qwen3 Coder Next (Amazon Bedrock adds six open weights models [135]), and GLM 5.3 followed in October 2026 for eligible customers (GLM 5.3 model card [216]). Amazon Ergo 1.0, Amazon’s open-weight coding model, reached Bedrock on 1 December 2026 at $1.00 input and $3.00 output per 1M tokens on Global cross-Region inference (AWS What’s New, Amazon Ergo [233]; AWS Price List, AmazonBedrock offer version 20261204184017 [187], accessed 7 December 2026).
 - Evidence: The gateway and data path to the open-weight model: in-account Bedrock or a third-party API.
 - Search: config, iac, agent-config, docs files for `litellm|gateway|proxy`, `(ANTHROPIC|OPENAI)_BASE_URL|base_url`, `openai\.gpt-oss|qwen\.|deepseek\.|mistral\.|meta\.llama`
 

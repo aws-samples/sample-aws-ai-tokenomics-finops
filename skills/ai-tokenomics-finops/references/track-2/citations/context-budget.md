@@ -5,12 +5,12 @@
 Runbook: https://aws-samples.github.io/sample-aws-ai-tokenomics-finops/#context-budget
 
 - [146] Claude Haiku 5.5 model card (features, pricing and long-context note). Amazon Bedrock User Guide, AWS; accessed 5 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html
-- [150] AWS Price List bulk offer, AmazonBedrockFoundationModels (offer version 20261123095841, us-east-1 Standard rows for Claude Sonnet 5.5 and Claude Haiku 5.5, Global rows for Claude Sonnet 4.5 and Claude Haiku 4.5, Claude Opus 5.5 cache-read rows and Claude Fable 5.2 Global rows). AWS; accessed 30 November 2026. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json
+- [150] AWS Price List bulk offer, AmazonBedrockFoundationModels (offer version 20261203074512, us-east-1 Standard rows for Claude Sonnet 5.5 and Claude Haiku 5.5, Global rows for Claude Sonnet 4.5 and Claude Haiku 4.5, Claude Opus 5.5 cache-read rows, Claude Fable 5.2 Global rows and GPT-5.6 Sol and GPT-5.6 Luna Global rows). AWS; accessed 7 December 2026. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json
 - [147] GPT-6 Sol model card (pricing, short and long context). Amazon Bedrock User Guide, AWS; accessed 5 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-sol.html
 - [148] GPT-6.1 Sol model card (features and pricing). Amazon Bedrock User Guide, AWS; accessed 5 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-sol.html
 - [191] GPT-6.1 Terra model card (pricing and service tiers). Amazon Bedrock User Guide, AWS; accessed 9 November 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-terra.html
-- [129] GPT-5.6 Sol model card, Service Tiers and pricing. Amazon Bedrock User Guide, AWS. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html
 - [95] GPT-5.6 Luna model card and pricing. Amazon Bedrock User Guide, AWS. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-luna.html
+- [129] GPT-5.6 Sol model card, Service Tiers and pricing. Amazon Bedrock User Guide, AWS. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html
 - [38] Effective context engineering for AI agents. Anthropic Engineering, Sep 2025. https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
 - [7] Cost optimization. AWS Prescriptive Guidance, Agentic AI on serverless. https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-serverless/cost-optimization.html
 - [200] Token Reduction Is Not Cost Reduction. arXiv:2607.12161 (preprint, v5, 12 August 2026); accessed 9 November 2026. https://arxiv.org/abs/2607.12161
