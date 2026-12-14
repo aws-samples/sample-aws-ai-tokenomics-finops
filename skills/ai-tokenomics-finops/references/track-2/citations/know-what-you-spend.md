@@ -12,7 +12,7 @@ Runbook: https://aws-samples.github.io/sample-aws-ai-tokenomics-finops/#know-wha
 - [47] Monitor model invocation using CloudWatch Logs and Amazon S3 (model invocation logging). Amazon Bedrock User Guide, AWS. https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html
 - [177] Migrating from FOCUS 1.0 to FOCUS 1.2. AWS Data Exports User Guide, AWS; accessed 5 November 2026. https://docs.aws.amazon.com/cur/latest/userguide/table-dictionary-focus-1-2-migrating.html
 - [176] Introducing FOCUS 1.4: Invoice Reconciliation, Commitment Details, and Specification Maturity. FinOps Foundation, June 2026; accessed 5 November 2026. https://www.finops.org/insights/introducing-focus-1-4/
-- [198] FOCUS 1.5 release scope: confirmed, in review and deferred. FinOps Foundation; accessed 9 November 2026, re-checked 16 November 2026. https://focus.finops.org/focus-1-5-release-scope/
+- [198] FOCUS 1.5 release scope: confirmed, in review and deferred. FinOps Foundation; accessed 9 November 2026, re-checked 14 December 2026. https://focus.finops.org/focus-1-5-release-scope/
 - [190] Token Economics: The Atomic Unit of AI Value. FinOps Foundation (Linux Foundation), May 2026; accessed 8 November 2026. https://www.finops.org/insights/token-economics-the-atomic-unit-of-ai-value/
 - [41] FinOps for AI Working Group. FinOps Foundation (Linux Foundation). https://www.finops.org/wg/finops-for-ai/
 - [213] FinOps for AI Overview. FinOps Foundation (Linux Foundation); accessed 16 November 2026. https://www.finops.org/wg/finops-for-ai-overview/
