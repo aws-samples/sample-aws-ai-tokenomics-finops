@@ -16,6 +16,23 @@ Options: `--bin <path>` for a client binary that is not on PATH, `--log <file>` 
 `smoke-log.jsonl` (use it when you test the runner itself), `--timeout <minutes>` (default 45). The client must
 already be signed in and configured for Amazon Bedrock. Node.js 22 or later, built-ins only.
 
+> [!WARNING]
+> **Known issue: Codex.** Codex is the one client that does not pass `first_action` yet; Claude Code and Kiro CLI
+> pass. Codex 0.174.0 (7 Dec) and 0.177.4 (14 Dec, UTC) opened `SKILL.md` with `sed`. After the description was
+> reworded (#47), Codex ran `read.mjs` first, but copied the relative path literally, which did not resolve from its
+> working directory. One variant made it list files (`rg --files`) first.
+>
+> - **Cause 1, the description is cut.** Codex shows the model only about the first 60 characters of each skill
+>   description (check with `codex debug prompt-input`; the cut is shorter when more skills are installed). A rule
+>   at the end of the description is never seen, so the description opens with the read command.
+> - **Not the cause: the sandbox.** Codex's bwrap sandbox could not start on the test host. Running Codex without it
+>   still opened `SKILL.md` with `sed`.
+> - **Runs vary.** Small wording changes moved the first command in both directions, so one run proves nothing.
+>
+> When you work on this: run each wording at least twice and compare; keep the exact read command first and the
+> description's opening under 60 characters; do not loosen the `first_action` or `file_tools_only` checks. Open
+> question: how to make Codex resolve the read command from its working directory.
+
 Each run:
 
 1. Copies `skills/ai-tokenomics-finops/examples/sample-bedrock-app/` into a fresh temporary folder (`git init`, no
