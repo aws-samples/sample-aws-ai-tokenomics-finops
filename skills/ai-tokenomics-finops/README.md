@@ -76,3 +76,7 @@ This release is Level 1: static review only.
 `references/` and `assets/` are generated from `content/index.html` and `content/assessment-evidence.json` by
 `npm run build:skill`; do not edit them. `npm run verify:skill` fails on drift, on a question without an evidence spec
 and on a spec without a question. Build and test commands are in [CONTRIBUTING](../../CONTRIBUTING.md#build-and-verify).
+
+> [!WARNING]
+> **Known issue: Codex** does not pass the smoke test's `first_action` check yet; read the
+> [smoke runner README](../../tools/smoke/README.md) before you change the description or the first-action wording.
