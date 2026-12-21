@@ -476,6 +476,8 @@ const REVIEWED_FACT_REPLACEMENT_MANIFEST = {
   // fallback count from 61 to 63 and Track 2's from 119 to 127; the evidence phrases name them.
   // 2026-11-23, sweep-4 content PR: nine newly cited references (216-224) take the Track 1 card's
   // fallback count from 63 to 68 and Track 2's from 127 to 131; the evidence phrases name them.
+  // 2026-12-21, sweep-8 content PR: two newly cited references (240 in Track 2, 241 in Track 1) take the
+  // Track 1 card's fallback count from 81 to 82 and Track 2's from 136 to 137; the evidence phrases name them.
   // 2026-12-14, sweep-7 content PR: five newly cited references (235-239) take the Track 1 card's
   // fallback count from 78 to 81 and Track 2's from 134 to 136; the evidence phrases name them.
   // 2026-12-07, sweep-6 content PR: five newly cited references (230-234) take the Track 1 card's
@@ -524,10 +526,10 @@ const REVIEWED_FACT_REPLACEMENT_MANIFEST = {
       owners: [
         reviewedOwner('integers:10', reviewedPhrase('11 levers 35 questions')),
         reviewedOwner('integers:32', reviewedPhrase('0/35 answered'), reviewedPhrase('0/39 answered')),
-        reviewedOwner('integers:36', reviewedPhrase('35 questions 81 references')),
+        reviewedOwner('integers:36', reviewedPhrase('35 questions 82 references')),
         reviewedOwner('integers:20', reviewedPhrase('17 levers 39 questions')),
-        reviewedOwner('integers:43', reviewedPhrase('39 questions 136 references')),
-        reviewedOwner('integers:75', reviewedPhrase('136 references'))
+        reviewedOwner('integers:43', reviewedPhrase('39 questions 137 references')),
+        reviewedOwner('integers:75', reviewedPhrase('137 references'))
       ]
     },
     {
@@ -575,7 +577,7 @@ const canonicalJson = (value) => {
 const reviewedManifestSha256 = (manifest) => createHash('sha256')
   .update(canonicalJson(manifest))
   .digest('hex');
-const REVIEWED_FACT_REPLACEMENT_MANIFEST_SHA256 = 'beae30138bc219dc7f472f14f474589ad4d562a6a089405a5e393c9d19ba501c';
+const REVIEWED_FACT_REPLACEMENT_MANIFEST_SHA256 = '944b6f42163eecc5253024b8a0472b69bc539ef96a042774c1174b9f700e8357';
 const FACT_REPLACEMENT_CONTRACTS = REVIEWED_FACT_REPLACEMENT_MANIFEST.contracts;
 
 /**
