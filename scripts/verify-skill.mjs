@@ -112,7 +112,7 @@ check('the first action is stated before anything else: open SKILL.md, then the 
 check('an unknown answer uses evidence source none, and a question that cannot apply is na without a search',
   /\*\*Never fabricate\.\*\*[^\n]*`unknown`, with evidence source `none`/.test(skill) && /\*\*Questions that do not fit\.\*\*[^\n]*answer `na`[^\n]*do not search/.test(skill));
 check('Stay small forbids listing the skill folder', /\*\*Stay small\.\*\*[^\n]*never list this skill's folder/.test(skill));
-check(`SKILL.md fits one read.mjs range (${MAX_LINES} lines) and its description says how to open it without a file-read tool`, skill.trimEnd().split('\n').length <= MAX_LINES && /scripts\/read\.mjs <this skill>\/SKILL\.md 1 \d+/.test(desc || ''), `${skill.trimEnd().split('\n').length} lines`);
+check(`SKILL.md fits one read.mjs range (${MAX_LINES} lines) and its description says how to open it without a file-read tool`, skill.trimEnd().split('\n').length <= MAX_LINES && /^"?Open: node (\.agents\/skills\/ai-tokenomics-finops|<this skill>)\/scripts\/read\.mjs \1\/SKILL\.md 1 \d+/.test(desc || ''), `${skill.trimEnd().split('\n').length} lines`);
 const readme = readFileSync(join(SKILL_DIR, 'README.md'), 'utf8');
 check('scripts/read.mjs exists and the install command copies scripts/', existsSync(join(SKILL_DIR, 'scripts', 'read.mjs')) && /cp -r SKILL\.md references assets scripts /.test(readme));
 check('every file SKILL.md names exists', links.every((l) => existsSync(join(SKILL_DIR, l))), links.join(', '));
