@@ -22,8 +22,9 @@ already be signed in and configured for Amazon Bedrock. Node.js 22 or later, bui
 >
 > - **The description is cut.** Codex shows the model only the start of each skill description (about 60
 >   characters in 0.174-0.177, about 170 in 0.179; check with `codex debug prompt-input`). The description opens
->   with the exact read command, written with the project path `.agents/skills/ai-tokenomics-finops/...`, which
->   resolves from the project root where Codex runs.
+>   with the exact read command, labelled `Codex:` and written with the project path
+>   `.agents/skills/ai-tokenomics-finops/...`, which resolves from the project root where Codex runs. Other clients
+>   are told to open the file with their file tool, so they do not copy Codex's path.
 > - **The sandbox denied the first command.** On a host where Codex's bwrap sandbox cannot start (for example
 >   inside another sandbox), every sandboxed command returns `Command denied by sandbox`, whatever the path. Codex
 >   then fell back to `sed`, `cat` or `pwd`. The description now says to rerun the same command escalated, never
