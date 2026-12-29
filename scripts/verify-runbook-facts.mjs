@@ -476,6 +476,8 @@ const REVIEWED_FACT_REPLACEMENT_MANIFEST = {
   // fallback count from 61 to 63 and Track 2's from 119 to 127; the evidence phrases name them.
   // 2026-11-23, sweep-4 content PR: nine newly cited references (216-224) take the Track 1 card's
   // fallback count from 63 to 68 and Track 2's from 127 to 131; the evidence phrases name them.
+  // 2026-12-29, sweep-9 content PR: two newly cited references (242 and 243, both Track 2) take Track 2's
+  // fallback count from 137 to 139; the evidence phrases name it.
   // 2026-12-21, sweep-8 content PR: two newly cited references (240 in Track 2, 241 in Track 1) take the
   // Track 1 card's fallback count from 81 to 82 and Track 2's from 136 to 137; the evidence phrases name them.
   // 2026-12-14, sweep-7 content PR: five newly cited references (235-239) take the Track 1 card's
@@ -528,8 +530,8 @@ const REVIEWED_FACT_REPLACEMENT_MANIFEST = {
         reviewedOwner('integers:32', reviewedPhrase('0/35 answered'), reviewedPhrase('0/39 answered')),
         reviewedOwner('integers:36', reviewedPhrase('35 questions 82 references')),
         reviewedOwner('integers:20', reviewedPhrase('17 levers 39 questions')),
-        reviewedOwner('integers:43', reviewedPhrase('39 questions 137 references')),
-        reviewedOwner('integers:75', reviewedPhrase('137 references'))
+        reviewedOwner('integers:43', reviewedPhrase('39 questions 139 references')),
+        reviewedOwner('integers:75', reviewedPhrase('139 references'))
       ]
     },
     {
@@ -577,7 +579,7 @@ const canonicalJson = (value) => {
 const reviewedManifestSha256 = (manifest) => createHash('sha256')
   .update(canonicalJson(manifest))
   .digest('hex');
-const REVIEWED_FACT_REPLACEMENT_MANIFEST_SHA256 = '944b6f42163eecc5253024b8a0472b69bc539ef96a042774c1174b9f700e8357';
+const REVIEWED_FACT_REPLACEMENT_MANIFEST_SHA256 = '709a8edf0bac5c4126185923fd2512062c68b5ee2fb6970bddbfd1c6e15c78c1';
 const FACT_REPLACEMENT_CONTRACTS = REVIEWED_FACT_REPLACEMENT_MANIFEST.contracts;
 
 /**
