@@ -187,9 +187,10 @@ async function checkReport(ws, calls, date) {
 }
 
 /** Build the log line from a finished (or failed) run. */
-export async function evaluate({ client, version, ws, transcript, date, wallSeconds, startError, runError }) {
+export async function evaluate({ client, version, ws, transcript, date, wallSeconds, startError, runError, descriptionShown }) {
   const calls = transcript ? CLIENTS[client].parse(transcript) : [];
-  const line = { date: new Date().toISOString(), client, client_version: version, skill_commit: skillCommit() };
+  const line = { date: new Date().toISOString(), client, client_version: version, skill_commit: skillCommit(),
+    ...(descriptionShown !== undefined ? { description_shown: descriptionShown } : {}) };
   if (startError || !calls.length) {
     return { ...line, first_action: 'not started', shell_calls: 0,
       checks: { first_action: false, file_tools_only: false, report_valid: false, report_identical: false },
@@ -217,6 +218,22 @@ function clientVersion(bin) {
   const r = spawnSync(bin, ['--version'], { encoding: 'utf8', timeout: 30000 });
   if (r.error) return { error: r.error.code === 'ENOENT' ? 'client binary not found' : 'client did not start' };
   return { version: `${r.stdout}${r.stderr}`.match(/\d+\.\d+\.\d+/)?.[0] || 'unknown' };
+}
+
+/**
+ * How many characters of this skill's description Codex shows the model in this workspace, or null when the prompt
+ * cannot be read. Codex splits one description budget evenly across every installed skill, so the number depends on
+ * the host, not on the skill or the client version.
+ */
+export function codexDescriptionShown(bin, ws) {
+  const r = spawnSync(bin, ['debug', 'prompt-input'], { cwd: ws, encoding: 'utf8', timeout: 60000, maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] });
+  return shownLength(r.status === 0 ? r.stdout : '');
+}
+
+/** The shown description length from `codex debug prompt-input` output (JSON-escaped text), or null. */
+export function shownLength(promptInput) {
+  const m = String(promptInput).match(/\\n- ai-tokenomics-finops: ((?:[^\\]|\\.)*?) \(file: /);
+  return m ? JSON.parse(`"${m[1]}"`).length : null;
 }
 
 function setUp(client) {
@@ -287,10 +304,11 @@ async function main() {
   } else {
     const { run, ws } = setUp(o.client);
     console.error(`smoke: ${o.client} ${v.version} in ${run}`);
+    const descriptionShown = o.client === 'codex' ? codexDescriptionShown(bin, ws) : undefined;
     const r = await runClient(bin, c.args(prompt(date), ws), ws, o.timeout, join(run, 'transcript.jsonl'));
     const runError = r.timedOut ? `timed out after ${o.timeout} min`
       : r.code !== 0 && !r.startError ? `client exited with code ${r.code}` : undefined;
-    const meta = { client: o.client, version: v.version, date, wallSeconds: r.wall, startError: r.startError, runError };
+    const meta = { client: o.client, version: v.version, date, wallSeconds: r.wall, startError: r.startError, runError, descriptionShown };
     writeFileSync(join(run, 'meta.json'), JSON.stringify(meta));
     line = await evaluate({ ...meta, ws, transcript: r.transcript });
   }
